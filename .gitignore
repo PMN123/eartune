@@ -1,0 +1,13 @@
+.build/
+build/
+.swiftpm/
+.DS_Store
+*.xcuserstate
+*.xcuserdata/
+*.xcarchive
+profile.json
+settings.json
+*.app/
+*.icns
+*.p12
+*.mobileprovision
